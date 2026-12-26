@@ -1,0 +1,27 @@
+---
+import { siteConfig } from '../config/site';
+
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+const normalized = currentPath.length > 1 ? currentPath.replace(/\/+$/, '') : '/';
+---
+
+<nav class="site-nav" aria-label="Primary">
+  {
+    siteConfig.nav.map((item) => {
+      const isActive = item.matchPaths.includes(currentPath) || item.matchPaths.includes(normalized);
+      return (
+        <a
+          href={item.href}
+          class="site-nav__link"
+          aria-current={isActive ? 'page' : undefined}
+        >
+          {item.label}
+        </a>
+      );
+    })
+  }
+</nav>

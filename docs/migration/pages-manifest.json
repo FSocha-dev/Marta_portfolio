@@ -1,0 +1,492 @@
+{
+  "site": {
+    "name": "marta socha",
+    "baseUrl": "https://www.martasocha.com",
+    "language": "en-US",
+    "platformSource": "Squarespace",
+    "xmlExportFile": "backup/Squarespace-Wordpress-Export-12-12-2026.xml",
+    "xmlPubDate": "Sat, 06 Dec 2025 15:47:05 +0000",
+    "copyright": "© 2026 MARTA SOCHA",
+    "favicon": {
+      "rel": "icon",
+      "type": "image/x-icon",
+      "href": "https://assets.squarespace.com/universal/default-favicon.ico",
+      "note": "Default Squarespace favicon; no custom brand favicon configured."
+    },
+    "fonts": {
+      "heading": "Sansita",
+      "body": "Oswald",
+      "metaAndButtons": "Nunito Sans",
+      "sourceHost": "file.squarespace-cdn.com"
+    },
+    "customCss": {
+      "md5": "703418a7246801c72738da339051926c",
+      "bytes": 306,
+      "identicalAcrossAllSavedPages": true,
+      "validCss": false,
+      "note": "Contains two concatenated Squarespace static MP4 URLs pasted accidentally without CSS syntax."
+    },
+    "navigation": {
+      "brand": {
+        "text": "marta socha",
+        "href": "/"
+      },
+      "headerLinks": [
+        {
+          "text": "selected works",
+          "href": "/",
+          "target": null
+        },
+        {
+          "text": "photo",
+          "href": "/photo-4",
+          "target": null
+        },
+        {
+          "text": "about",
+          "href": "/about",
+          "target": null
+        }
+      ],
+      "skipLink": {
+        "text": "Skip to Content",
+        "href": "#page"
+      },
+      "footer": {
+        "social": [
+          {
+            "platform": "Instagram",
+            "href": "https://www.instagram.com/socha.color/",
+            "target": "_blank",
+            "ariaLabel": "Instagram"
+          }
+        ],
+        "contact": {
+          "text": "socha.post@gmail.com",
+          "href": "https://mail.google.com/mail/?view=cm&fs=1&to=socha.post@gmail.com",
+          "target": "_blank",
+          "note": "Uses Gmail web compose URL instead of mailto: protocol."
+        },
+        "copyright": "© 2026 MARTA SOCHA"
+      }
+    },
+    "seoDefaults": {
+      "metaDescription": "",
+      "ogSiteName": "marta socha",
+      "ogType": "website",
+      "ogImage": null,
+      "twitterCard": "summary",
+      "structuredData": [
+        {
+          "@context": "http://schema.org",
+          "@type": "WebSite",
+          "name": "marta socha",
+          "url": "https://www.martasocha.com",
+          "description": ""
+        },
+        {
+          "@context": "http://schema.org",
+          "@type": "LocalBusiness",
+          "address": "",
+          "openingHours": ""
+        }
+      ]
+    }
+  },
+  "activePages": [
+    {
+      "id": "home",
+      "savedHtml": "backup/marta socha.html",
+      "xmlPostId": "0",
+      "xmlSlug": "selected-works",
+      "slug": "/",
+      "canonicalUrl": "https://www.martasocha.com/",
+      "ogUrl": "https://www.martasocha.com",
+      "collectionId": "693451bdb441ab55bd8f45af",
+      "title": "marta socha",
+      "ogTitle": "marta socha",
+      "metaDescription": "",
+      "lang": "en-US",
+      "type": "portfolio-grid",
+      "projectCount": 8,
+      "textContent": {
+        "captions": [
+          "NEW BALANCE",
+          "PRM",
+          "COALS - PIERROT",
+          "MASTERCARD",
+          "JD SPORTS FRIENDS FAMILY",
+          "YOUNG IGI - S.D.A.",
+          "OTSOCHODZI - NEW YORK FREESTYLE",
+          "ŻABKA x PROSTO"
+        ],
+        "credits": null,
+        "descriptions": null
+      }
+    },
+    {
+      "id": "about",
+      "savedHtml": "backup/about — marta socha.html",
+      "xmlPostId": "1",
+      "xmlSlug": "about",
+      "slug": "/about",
+      "canonicalUrl": "https://www.martasocha.com/about",
+      "ogUrl": "https://www.martasocha.com/about",
+      "collectionId": "693450703c99c227bb6c85fc",
+      "title": "about — marta socha",
+      "ogTitle": "about — marta socha",
+      "metaDescription": "",
+      "lang": "en-US",
+      "type": "about",
+      "textContent": {
+        "paragraphs": [
+          {
+            "tag": "h4",
+            "text": "Colorist based in Warsaw, Poland. Work spans commercial and music video work to feature documentaries and short form fiction."
+          },
+          {
+            "tag": "h4",
+            "text": "Feel free to say hi!"
+          }
+        ]
+      },
+      "images": [
+        {
+          "filename": "200017960017POST.jpg",
+          "localWebpAsset": "backup/assets/200017960017POST.webp",
+          "dimensions": "4284x4492",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "savedHtml": "backup/photo — marta socha.html",
+      "xmlPostId": "12",
+      "xmlSlug": "photo-4",
+      "slug": "/photo-4",
+      "canonicalUrl": "https://www.martasocha.com/photo-4",
+      "ogUrl": "https://www.martasocha.com/photo-4",
+      "collectionId": "698a265273537668f1401743",
+      "title": "photo — marta socha",
+      "ogTitle": "photo — marta socha",
+      "metaDescription": "",
+      "lang": "en-US",
+      "type": "photo-gallery-with-lightbox-carousel",
+      "galleryOrder": [
+        { "index": 1, "file": "02.jpg", "localWebp": "backup/assets/02.webp", "dimensions": "1542x1028", "alt": "02.jpg" },
+        { "index": 2, "file": "03.jpg", "localWebp": "backup/assets/03.webp", "dimensions": "1928x1570", "alt": "03.jpg" },
+        { "index": 3, "file": "04.jpg", "localWebp": "backup/assets/04.webp", "dimensions": "1214x809", "alt": "04.jpg" },
+        { "index": 4, "file": "05.jpg", "localWebp": "backup/assets/05.webp", "dimensions": "4437x3455", "alt": "05.jpg" },
+        { "index": 5, "file": "06.jpg", "localWebp": "backup/assets/06.webp", "dimensions": "1746x1475", "alt": "06.jpg" },
+        { "index": 6, "file": "07.jpg", "localWebp": "backup/assets/07.webp", "dimensions": "1578x1052", "alt": "07.jpg" },
+        { "index": 7, "file": "08.jpg", "localWebp": "backup/assets/08.webp", "dimensions": "3610x4539", "alt": "08.jpg" },
+        { "index": 8, "file": "09.jpg", "localWebp": "backup/assets/09.webp", "dimensions": "908x1145", "alt": "09.jpg" },
+        { "index": 9, "file": "10.jpg", "localWebp": "backup/assets/10.webp", "dimensions": "2006x1733", "alt": "10.jpg" },
+        { "index": 10, "file": "11.jpg", "localWebp": "backup/assets/11.webp", "dimensions": "6046x4100", "alt": "11.jpg" },
+        { "index": 11, "file": "12.jpg", "localWebp": "backup/assets/12.webp", "dimensions": "1762x1175", "alt": "12.jpg" },
+        { "index": 12, "file": "01.jpg", "localWebp": "backup/assets/01.webp", "dimensions": "3294x4068", "alt": "01.jpg" }
+      ],
+      "carouselOrder": ["01.jpg", "02.jpg", "03.jpg", "04.jpg", "05.jpg", "06.jpg", "07.jpg", "08.jpg", "09.jpg", "10.jpg", "11.jpg", "12.jpg"],
+      "note": "Saved HTML contains 24 <img> elements (12 grid items in 02..12,01 order + 12 lightbox/carousel slides in 01..12 order)."
+    }
+  ],
+  "videoProjects": [
+    {
+      "order": 1,
+      "gridRow": 1,
+      "gridColumn": "left",
+      "homepageCaption": "NEW BALANCE",
+      "homepageLinkHref": "https://www.martasocha.com/new-balance",
+      "homepageLinkTarget": "_blank",
+      "homepageVideoImplementation": "sqs-block-video",
+      "homepageVideoBlockId": "block-yui_3_17_2_1_1779309087660_3362",
+      "homepageVideoSource": {
+        "type": "squarespace-hls",
+        "uuid": "985da6ec-9bba-413e-ac85-9cc8e6c3e6e9"
+      },
+      "subpage": {
+        "id": "new-balance",
+        "savedHtml": "backup/podstrony z nagraniami video/NEW BALANCE — marta socha.html",
+        "harFile": "backup/podstrony z nagraniami video/pliki har dla podstron z video/new balance.har",
+        "xmlPostId": "15",
+        "slug": "/new-balance",
+        "canonicalUrl": "https://www.martasocha.com/new-balance",
+        "collectionId": "6a0c2c8af13daf71262981e5",
+        "title": "NEW BALANCE — marta socha",
+        "vimeoId": "1193492334",
+        "vimeoEmbedTitle": "New Balance",
+        "vimeoThumbnailId": "2158975866",
+        "iframeDimensions": "350x240",
+        "credits": null,
+        "description": null
+      }
+    },
+    {
+      "order": 2,
+      "gridRow": 1,
+      "gridColumn": "right",
+      "homepageCaption": "PRM",
+      "homepageLinkHref": "https://www.martasocha.com/prm",
+      "homepageLinkTarget": "_blank",
+      "homepageVideoImplementation": "sqs-block-video",
+      "homepageVideoBlockId": "block-yui_3_17_2_1_1779309087660_5464",
+      "homepageVideoSource": {
+        "type": "squarespace-hls",
+        "uuid": "af409137-4757-4f4b-ac10-46921d6c9017"
+      },
+      "subpage": {
+        "id": "prm",
+        "savedHtml": "backup/podstrony z nagraniami video/PRM — marta socha.html",
+        "harFile": "backup/podstrony z nagraniami video/pliki har dla podstron z video/prm.har",
+        "xmlPostId": "5",
+        "slug": "/prm",
+        "canonicalUrl": "https://www.martasocha.com/prm",
+        "collectionId": "695aadbc7c1ee40e930dcd87",
+        "title": "PRM — marta socha",
+        "vimeoId": "1186714071",
+        "vimeoEmbedTitle": "PRM",
+        "vimeoThumbnailId": "2150474856",
+        "iframeDimensions": "426x240",
+        "credits": null,
+        "description": null
+      }
+    },
+    {
+      "order": 3,
+      "gridRow": 2,
+      "gridColumn": "left",
+      "homepageCaption": "COALS - PIERROT",
+      "homepageLinkHref": "https://www.martasocha.com/coals",
+      "homepageLinkTarget": "_blank",
+      "homepageVideoImplementation": "sqs-block-video",
+      "homepageVideoBlockId": "block-yui_3_17_2_1_1779134903003_4789",
+      "homepageVideoSource": {
+        "type": "squarespace-hls",
+        "uuid": "2a384a29-7d84-4cdb-9070-25dcde76ccea"
+      },
+      "subpage": {
+        "id": "coals",
+        "savedHtml": "backup/podstrony z nagraniami video/COALS — marta socha.html",
+        "harFile": "backup/podstrony z nagraniami video/pliki har dla podstron z video/coals.har",
+        "xmlPostId": "14",
+        "slug": "/coals",
+        "canonicalUrl": "https://www.martasocha.com/coals",
+        "collectionId": "6a0b75648c00c5779c410d65",
+        "title": "COALS — marta socha",
+        "vimeoId": "1180520396",
+        "vimeoEmbedTitle": "COALS - Pierrot",
+        "vimeoThumbnailId": "2142652320",
+        "iframeDimensions": "426x240",
+        "credits": null,
+        "description": null
+      }
+    },
+    {
+      "order": 4,
+      "gridRow": 2,
+      "gridColumn": "right",
+      "homepageCaption": "MASTERCARD",
+      "homepageLinkHref": "https://www.martasocha.com/mastercard",
+      "homepageLinkTarget": "_blank",
+      "homepageVideoImplementation": "sqs-block-video",
+      "homepageVideoBlockId": "block-yui_3_17_2_1_1779174214278_3148",
+      "homepageVideoSource": {
+        "type": "squarespace-hls",
+        "uuid": "fb19b4da-55f5-4b1c-a5dc-c7f9fa3bddfe"
+      },
+      "subpage": {
+        "id": "mastercard",
+        "savedHtml": "backup/podstrony z nagraniami video/MASTERCARD — marta socha.html",
+        "harFile": "backup/podstrony z nagraniami video/pliki har dla podstron z video/mastercard.har",
+        "xmlPostId": "16",
+        "slug": "/mastercard",
+        "canonicalUrl": "https://www.martasocha.com/mastercard",
+        "collectionId": "6a0e119c5bc9012948acf2f0",
+        "title": "MASTERCARD — marta socha",
+        "vimeoId": "1193638324",
+        "vimeoEmbedTitle": "MATA x MASTERCARD",
+        "vimeoThumbnailId": "2159159878",
+        "iframeDimensions": "426x240",
+        "credits": null,
+        "description": null
+      }
+    },
+    {
+      "order": 5,
+      "gridRow": 3,
+      "gridColumn": "left",
+      "homepageCaption": "JD SPORTS FRIENDS FAMILY",
+      "homepageLinkHref": "https://www.martasocha.com/jd-family-1",
+      "homepageLinkTarget": "_blank",
+      "homepageVideoImplementation": "sqs-block-code",
+      "homepageVideoBlockId": "block-yui_3_17_2_1_1779309087660_4510",
+      "homepageVideoSource": {
+        "type": "squarespace-static-mp4",
+        "filename": "JD_SAJT_NOV.mp4",
+        "url": "https://static1.squarespace.com/static/69344ff92973be3dd3fbe2fa/t/695ae860dd8a730a37a75f5d/1767565411870/JD_SAJT_NOV.mp4"
+      },
+      "subpage": {
+        "id": "jd-friends",
+        "savedHtml": "backup/podstrony z nagraniami video/JD FRIENDS — marta socha.html",
+        "harFile": "backup/podstrony z nagraniami video/pliki har dla podstron z video/jd friends.har",
+        "xmlPostId": "8",
+        "slug": "/jd-family-1",
+        "canonicalUrl": "https://www.martasocha.com/jd-family-1",
+        "collectionId": "695adba4fc05391c8fda53bd",
+        "title": "JD FRIENDS — marta socha",
+        "vimeoId": "1151393111",
+        "vimeoEmbedTitle": "JD SPORTS CHRISTMAS FAMILY",
+        "vimeoThumbnailId": "2102578464",
+        "iframeDimensions": "426x240",
+        "credits": null,
+        "description": null
+      }
+    },
+    {
+      "order": 6,
+      "gridRow": 3,
+      "gridColumn": "right",
+      "homepageCaption": "YOUNG IGI - S.D.A.",
+      "homepageLinkHref": "https://www.martasocha.com/igi-sda",
+      "homepageLinkTarget": "_blank",
+      "homepageVideoImplementation": "sqs-block-code",
+      "homepageVideoBlockId": "block-yui_3_17_2_1_1766774875240_1579",
+      "homepageVideoSource": {
+        "type": "squarespace-static-mp4",
+        "filename": "SDA_SAJT.mp4",
+        "url": "https://static1.squarespace.com/static/69344ff92973be3dd3fbe2fa/t/695ab075576647640e75e272/1767551094960/SDA_SAJT.mp4"
+      },
+      "subpage": {
+        "id": "igi-sda",
+        "savedHtml": "backup/podstrony z nagraniami video/IGI SDA — marta socha.html",
+        "harFile": "backup/podstrony z nagraniami video/pliki har dla podstron z video/igi sda.har",
+        "xmlPostId": "6",
+        "slug": "/igi-sda",
+        "canonicalUrl": "https://www.martasocha.com/igi-sda",
+        "collectionId": "695aadc6e93eca087a8aec00",
+        "title": "IGI SDA — marta socha",
+        "vimeoId": "1018586586",
+        "vimeoEmbedTitle": "Young Igi - S.D.A.",
+        "vimeoThumbnailId": "1936811873",
+        "iframeDimensions": "426x240",
+        "credits": null,
+        "description": null
+      }
+    },
+    {
+      "order": 7,
+      "gridRow": 4,
+      "gridColumn": "left",
+      "homepageCaption": "OTSOCHODZI - NEW YORK FREESTYLE",
+      "homepageLinkHref": "https://www.martasocha.com/ots-nyc",
+      "homepageLinkTarget": null,
+      "homepageVideoImplementation": "sqs-block-code",
+      "homepageVideoBlockId": "block-yui_3_17_2_1_1766774875240_466",
+      "homepageVideoSource": {
+        "type": "squarespace-static-mp4",
+        "filename": "OTS_NYC_SAJT.mp4",
+        "url": "https://static1.squarespace.com/static/69344ff92973be3dd3fbe2fa/t/695adf64d56759562176621b/1767563113054/OTS_NYC_SAJT.mp4"
+      },
+      "subpage": {
+        "id": "ots-nyc",
+        "savedHtml": "backup/podstrony z nagraniami video/OTS NYC — marta socha.html",
+        "harFile": "backup/podstrony z nagraniami video/pliki har dla podstron z video/ots nyc.har",
+        "xmlPostId": "10",
+        "slug": "/ots-nyc",
+        "canonicalUrl": "https://www.martasocha.com/ots-nyc",
+        "collectionId": "695ade704d0c691741c925dc",
+        "title": "OTS NYC — marta socha",
+        "vimeoId": "1151397560",
+        "vimeoEmbedTitle": "Otsochodzi - New York Freestyle",
+        "vimeoThumbnailId": "2102584119",
+        "iframeDimensions": "426x240",
+        "credits": null,
+        "description": null
+      }
+    },
+    {
+      "order": 8,
+      "gridRow": 4,
+      "gridColumn": "right",
+      "homepageCaption": "ŻABKA x PROSTO",
+      "homepageLinkHref": "https://www.martasocha.com/zabka",
+      "homepageLinkTarget": "_blank",
+      "homepageVideoImplementation": "sqs-block-code",
+      "homepageVideoBlockId": "block-yui_3_17_2_1_1766774875240_732",
+      "homepageVideoSource": {
+        "type": "squarespace-static-mp4",
+        "filename": "ZABKA_SAJT_NOV+NOV.mp4",
+        "url": "https://static1.squarespace.com/static/69344ff92973be3dd3fbe2fa/t/695ae91c780a38578feb27a3/1767565600705/ZABKA_SAJT_NOV+NOV.mp4"
+      },
+      "subpage": {
+        "id": "zabka",
+        "savedHtml": "backup/podstrony z nagraniami video/ZABKA — marta socha.html",
+        "harFile": "backup/podstrony z nagraniami video/pliki har dla podstron z video/zabka.har",
+        "xmlPostId": "4",
+        "slug": "/zabka",
+        "canonicalUrl": "https://www.martasocha.com/zabka",
+        "collectionId": "695aaba7a125a533bff56126",
+        "title": "ZABKA — marta socha",
+        "vimeoId": "1018584066",
+        "vimeoEmbedTitle": "ŻABKA x PROSTO",
+        "vimeoThumbnailId": "1936808375",
+        "iframeDimensions": "426x240",
+        "credits": null,
+        "description": null
+      }
+    }
+  ],
+  "unlinkedXmlOnlyPages": [
+    {
+      "xmlPostId": "2",
+      "slug": "/photo-2",
+      "title": "photo 2",
+      "type": "photo-gallery-alternate",
+      "imageCount": 24,
+      "vimeoId": null,
+      "note": "Published in XML export, unlinked from navigation. Older lightbox photo gallery."
+    },
+    {
+      "xmlPostId": "13",
+      "slug": "/photo-1",
+      "title": "photo 3",
+      "type": "photo-gallery-alternate",
+      "imageCount": 11,
+      "vimeoId": null,
+      "note": "Published in XML export, unlinked from navigation. Older 11-photo gallery."
+    },
+    {
+      "xmlPostId": "3",
+      "slug": "/ots-mija",
+      "title": "OTS MIJA",
+      "type": "video-subpage-unlinked",
+      "vimeoId": "1104224949",
+      "note": "Published in XML export, not linked on homepage or navigation."
+    },
+    {
+      "xmlPostId": "7",
+      "slug": "/jd-family",
+      "title": "JD FAMILY",
+      "type": "video-subpage-unlinked",
+      "vimeoId": "1151392492",
+      "note": "Published in XML export, not linked on homepage or navigation (homepage links to /jd-family-1 instead)."
+    },
+    {
+      "xmlPostId": "9",
+      "slug": "/ots-blok",
+      "title": "OTS BLOK",
+      "type": "video-subpage-unlinked",
+      "vimeoId": "1151395641",
+      "note": "Published in XML export, not linked on homepage or navigation."
+    },
+    {
+      "xmlPostId": "11",
+      "slug": "/showreel",
+      "title": "showreel",
+      "type": "video-subpage-unlinked",
+      "vimeoId": "1161841289",
+      "note": "Published in XML export, not linked on homepage or navigation."
+    }
+  ]
+}

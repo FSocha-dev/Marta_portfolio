@@ -1,0 +1,44 @@
+---
+interface Props {
+  vimeoId: string;
+  vimeoHash?: string;
+  title: string;
+  aspectRatio?: string;
+}
+
+const { vimeoId, vimeoHash, title, aspectRatio = '16 / 9' } = Astro.props;
+const params = new URLSearchParams({
+  app_id: '122963',
+});
+if (vimeoHash) {
+  params.set('h', vimeoHash);
+}
+const embedUrl = `https://player.vimeo.com/video/${vimeoId}?${params.toString()}`;
+---
+
+<div class="vimeo-frame" style={`aspect-ratio: ${aspectRatio};`}>
+  <iframe
+    src={embedUrl}
+    title={title}
+    allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+    loading="eager"
+  ></iframe>
+</div>
+
+<style>
+  .vimeo-frame {
+    position: relative;
+    width: 100%;
+    background-color: #000000;
+  }
+
+  .vimeo-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+</style>

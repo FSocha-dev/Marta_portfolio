@@ -1,0 +1,29 @@
+---
+import { siteConfig } from '../config/site';
+import Navigation from './Navigation.astro';
+import MobileMenu from './MobileMenu.astro';
+
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+---
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a href="/" class="site-title">{siteConfig.title}</a>
+    <Navigation currentPath={currentPath} />
+    <button
+      id="menu-toggle"
+      class="menu-toggle"
+      type="button"
+      aria-label="Open Menu"
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+    >
+      <span class="menu-toggle__lines" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+<MobileMenu currentPath={currentPath} />

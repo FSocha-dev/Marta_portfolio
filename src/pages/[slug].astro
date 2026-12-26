@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import VimeoVideo from '../components/VimeoVideo.astro';
+import { publishedProjects } from '../data/projects';
+import type { Project } from '../types/portfolio';
+
+export function getStaticPaths() {
+  return publishedProjects.map((project) => ({
+    params: { slug: project.slug },
+    props: { project },
+  }));
+}
+
+interface Props {
+  project: Project;
+}
+
+const { project } = Astro.props;
+---
+
+<BaseLayout title={project.pageTitle}>
+  <section
+    class:list={[
+      'video-subpage',
+      project.subpageWidth === 'wide' ? 'video-subpage--wide' : 'video-subpage--medium',
+    ]}
+    aria-label={project.title}
+  >
+    <h1 class="visually-hidden">{project.title}</h1>
+    <VimeoVideo
+      vimeoId={project.vimeoId}
+      vimeoHash={project.vimeoHash}
+      title={project.vimeoTitle}
+      aspectRatio={project.subpageAspectRatio}
+    />
+  </section>
+</BaseLayout>

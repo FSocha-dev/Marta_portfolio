@@ -1,0 +1,30 @@
+:root {
+  /* Authoritative Squarespace palette tokens (sRGB) */
+  --color-bg: #000000;
+  --color-heading: #960000;
+  --color-accent: #C80505;
+  --color-text: #C80505;
+
+  /* Font stacks (self-hosted via @fontsource) */
+  --font-heading: 'Sansita', Georgia, serif;
+  --font-body: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-meta: 'Nunito Sans', system-ui, -apple-system, sans-serif;
+
+  /* Typography scale */
+  --base-font-size: 16px;
+  --site-title-size-value: 1.5;
+  --mobile-site-title-size-value: 1;
+  --heading-4-size: 1.6rem;
+  --nav-font-size: 1rem;
+  --body-font-size: 1rem;
+
+  /* Spacing & layout */
+  --max-page-width: 2000px;
+  --site-max-width: 1500px;
+  --page-padding-desktop: 4vw;
+  --page-padding-mobile: 6vw;
+  --grid-gap: 11px;
+
+  /* Transitions */
+  --ease-gallery: cubic-bezier(0.4, 0, 0.2, 1);
+}

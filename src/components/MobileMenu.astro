@@ -1,0 +1,68 @@
+---
+import { siteConfig } from '../config/site';
+
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+const normalized = currentPath.length > 1 ? currentPath.replace(/\/+$/, '') : '/';
+---
+
+<div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+  <nav class="mobile-menu__nav" aria-label="Mobile">
+    {
+      siteConfig.nav.map((item) => {
+        const isActive = item.matchPaths.includes(currentPath) || item.matchPaths.includes(normalized);
+        return (
+          <a
+            href={item.href}
+            class="mobile-menu__link"
+            aria-current={isActive ? 'page' : undefined}
+          >
+            {item.label}
+          </a>
+        );
+      })
+    }
+  </nav>
+</div>
+
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+
+  if (toggle && menu) {
+    const setOpen = (open: boolean) => {
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Close Menu' : 'Open Menu');
+      menu.classList.toggle('is-open', open);
+      menu.setAttribute('aria-hidden', String(!open));
+      document.body.style.overflow = open ? 'hidden' : '';
+    };
+
+    toggle.addEventListener('click', () => {
+      const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+      setOpen(!isOpen);
+    });
+
+    menu.addEventListener('click', (event) => {
+      if (event.target === menu) {
+        setOpen(false);
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+
+    window.matchMedia('(min-width: 768px)').addEventListener('change', (mq) => {
+      if (mq.matches) {
+        setOpen(false);
+      }
+    });
+  }
+</script>

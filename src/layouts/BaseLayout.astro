@@ -1,0 +1,63 @@
+---
+import '@fontsource/sansita/latin-700.css';
+import '@fontsource/sansita/latin-ext-700.css';
+import '@fontsource/sansita/latin-700-italic.css';
+import '@fontsource/sansita/latin-ext-700-italic.css';
+import '@fontsource/oswald/latin-400.css';
+import '@fontsource/oswald/latin-ext-400.css';
+import '@fontsource/oswald/latin-700.css';
+import '@fontsource/oswald/latin-ext-700.css';
+import '@fontsource/nunito-sans/latin-400.css';
+import '@fontsource/nunito-sans/latin-ext-400.css';
+import '@fontsource/nunito-sans/latin-700.css';
+import '@fontsource/nunito-sans/latin-ext-700.css';
+
+import '../styles/tokens.css';
+import '../styles/global.css';
+import '../styles/layout.css';
+
+import { siteConfig } from '../config/site';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title, description = siteConfig.description } = Astro.props;
+const fullTitle = title ? `${title} — ${siteConfig.title}` : siteConfig.title;
+const currentPath = Astro.url.pathname;
+const canonicalUrl = new URL(currentPath, siteConfig.url).href;
+const ogImageUrl = new URL(siteConfig.ogImage, siteConfig.url).href;
+---
+
+<!doctype html>
+<html lang={siteConfig.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:site_name" content={siteConfig.title} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+  </head>
+  <body>
+    <a href="#page" class="skip-link">Skip to Content</a>
+    <Header currentPath={currentPath} />
+    <main id="page">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

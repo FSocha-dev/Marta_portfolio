@@ -1,0 +1,307 @@
+---
+import type { PhotoItem } from '../types/portfolio';
+
+interface Props {
+  photos: PhotoItem[];
+}
+
+const { photos } = Astro.props;
+---
+
+<section class="gallery" aria-label="Photography slideshow" data-gallery>
+  <div class="gallery__stage-wrap">
+    <button
+      type="button"
+      class="gallery__arrow gallery__arrow--prev"
+      aria-label="Previous Slide"
+      data-gallery-prev
+    >
+      <svg viewBox="0 0 24 48" width="18" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="20 4 4 24 20 44"></polyline>
+      </svg>
+    </button>
+
+    <div class="gallery__viewport" aria-live="polite">
+      {
+        photos.map((photo, idx) => (
+          <figure
+            class:list={['gallery__slide', { 'is-active': idx === 0 }]}
+            data-gallery-slide={idx}
+            aria-hidden={idx !== 0 ? 'true' : 'false'}
+          >
+            <img
+              src={photo.src}
+              alt={photo.alt}
+              width={photo.width}
+              height={photo.height}
+              loading={idx === 0 ? 'eager' : 'lazy'}
+              decoding="async"
+            />
+          </figure>
+        ))
+      }
+    </div>
+
+    <button
+      type="button"
+      class="gallery__arrow gallery__arrow--next"
+      aria-label="Next Slide"
+      data-gallery-next
+    >
+      <svg viewBox="0 0 24 48" width="18" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="4 4 20 24 4 44"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  <div class="gallery__thumbs-wrap" role="tablist" aria-label="Gallery thumbnails">
+    <div class="gallery__thumbs" data-gallery-thumbs>
+      {
+        photos.map((photo, idx) => (
+          <button
+            type="button"
+            class:list={['gallery__thumb', { 'is-active': idx === 0 }]}
+            role="tab"
+            aria-selected={idx === 0 ? 'true' : 'false'}
+            aria-label={`Slide ${idx + 1} of ${photos.length}`}
+            data-gallery-thumb={idx}
+          >
+            <img
+              src={photo.src}
+              alt=""
+              width="80"
+              height="80"
+              loading="eager"
+              decoding="async"
+            />
+          </button>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<script>
+  const gallery = document.querySelector<HTMLElement>('[data-gallery]');
+  if (gallery) {
+    const slides = Array.from(gallery.querySelectorAll<HTMLElement>('[data-gallery-slide]'));
+    const thumbs = Array.from(gallery.querySelectorAll<HTMLButtonElement>('[data-gallery-thumb]'));
+    const prevBtn = gallery.querySelector<HTMLButtonElement>('[data-gallery-prev]');
+    const nextBtn = gallery.querySelector<HTMLButtonElement>('[data-gallery-next]');
+    const thumbsStrip = gallery.querySelector<HTMLElement>('[data-gallery-thumbs]');
+    let current = 0;
+
+    const showSlide = (nextIndex: number) => {
+      const total = slides.length;
+      if (total === 0) return;
+      current = (nextIndex + total) % total;
+
+      slides.forEach((slide, idx) => {
+        const active = idx === current;
+        slide.classList.toggle('is-active', active);
+        slide.setAttribute('aria-hidden', String(!active));
+      });
+
+      thumbs.forEach((thumb, idx) => {
+        const active = idx === current;
+        thumb.classList.toggle('is-active', active);
+        thumb.setAttribute('aria-selected', String(active));
+      });
+
+      const activeThumb = thumbs[current];
+      if (activeThumb && thumbsStrip) {
+        const targetLeft =
+          activeThumb.offsetLeft - thumbsStrip.clientWidth / 2 + activeThumb.clientWidth / 2;
+        thumbsStrip.scrollTo({ left: targetLeft, behavior: 'smooth' });
+      }
+    };
+
+    prevBtn?.addEventListener('click', () => showSlide(current - 1));
+    nextBtn?.addEventListener('click', () => showSlide(current + 1));
+
+    thumbs.forEach((thumb, idx) => {
+      thumb.addEventListener('click', () => showSlide(idx));
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') showSlide(current - 1);
+      if (event.key === 'ArrowRight') showSlide(current + 1);
+    });
+
+    let touchStartX = 0;
+    const viewport = gallery.querySelector<HTMLElement>('.gallery__viewport');
+    viewport?.addEventListener(
+      'touchstart',
+      (event) => {
+        touchStartX = event.changedTouches[0]?.screenX ?? 0;
+      },
+      { passive: true },
+    );
+    viewport?.addEventListener(
+      'touchend',
+      (event) => {
+        const endX = event.changedTouches[0]?.screenX ?? 0;
+        const delta = endX - touchStartX;
+        if (Math.abs(delta) > 40) {
+          showSlide(delta < 0 ? current + 1 : current - 1);
+        }
+      },
+      { passive: true },
+    );
+  }
+</script>
+
+<style>
+  .gallery {
+    width: 100%;
+    padding: 0.5rem 0 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gallery__stage-wrap {
+    position: relative;
+    width: 100%;
+    max-width: var(--max-page-width);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-inline: var(--page-padding-desktop);
+  }
+
+  .gallery__viewport {
+    position: relative;
+    width: 75%;
+    height: min(68vh, 720px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .gallery__slide {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 600ms var(--ease-gallery);
+  }
+
+  .gallery__slide.is-active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .gallery__slide img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .gallery__arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    background: transparent;
+    border: 0;
+    padding: 8px 10px 8px 8px;
+    color: var(--color-accent);
+    opacity: 0.75;
+    cursor: pointer;
+    transition: opacity 600ms var(--ease-gallery);
+  }
+
+  .gallery__arrow:hover {
+    opacity: 1;
+  }
+
+  .gallery__arrow--prev {
+    left: 1.5vw;
+  }
+
+  .gallery__arrow--next {
+    right: 1.5vw;
+  }
+
+  .gallery__thumbs-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 1.25rem;
+  }
+
+  .gallery__thumbs {
+    width: 60%;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .gallery__thumbs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .gallery__thumb {
+    flex: 0 0 80px;
+    width: 80px;
+    height: 80px;
+    padding: 0;
+    border: 0;
+    background: #000000;
+    cursor: pointer;
+    opacity: 0.4;
+    transition: opacity 600ms var(--ease-gallery);
+    overflow: hidden;
+  }
+
+  .gallery__thumb:hover,
+  .gallery__thumb.is-active {
+    opacity: 1;
+  }
+
+  .gallery__thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  @media (max-width: 767px) {
+    .gallery__stage-wrap {
+      padding-inline: var(--page-padding-mobile);
+    }
+
+    .gallery__viewport {
+      width: 100%;
+      height: 55vh;
+    }
+
+    .gallery__arrow--prev {
+      left: 0.5rem;
+    }
+
+    .gallery__arrow--next {
+      right: 0.5rem;
+    }
+
+    .gallery__thumbs {
+      width: 100%;
+      padding-inline: var(--page-padding-mobile);
+    }
+
+    .gallery__thumb {
+      flex: 0 0 64px;
+      width: 64px;
+      height: 64px;
+    }
+  }
+</style>

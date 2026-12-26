@@ -1,0 +1,79 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+
+interface Props {
+  src: string;
+  title: string;
+  aspectRatio?: string;
+  poster?: string;
+}
+
+const { src, title, aspectRatio = '16 / 9', poster } = Astro.props;
+const publicFilePath = path.join(process.cwd(), 'public', src.replace(/^\//, ''));
+const exists = fs.existsSync(publicFilePath);
+---
+
+<div class="local-video-wrap" style={`aspect-ratio: ${aspectRatio};`}>
+  {
+    exists ? (
+      <video
+        class="local-video"
+        autoplay
+        loop
+        muted
+        playsinline
+        preload="metadata"
+        poster={poster}
+        aria-label={`${title} video preview`}
+      >
+        <source src={src} type="video/mp4" />
+      </video>
+    ) : (
+      <div
+        class="local-video-placeholder"
+        data-missing-video={src}
+        role="img"
+        aria-label={`${title} preview video pending local file ${src}`}
+      >
+        <span class="local-video-placeholder__label">
+          Missing local preview: {src.split('/').pop()}
+        </span>
+      </div>
+    )
+  }
+</div>
+
+<style>
+  .local-video-wrap {
+    width: 100%;
+    background-color: #000000;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .local-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .local-video-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #080808;
+    border: 1px dashed rgba(200, 5, 5, 0.35);
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .local-video-placeholder__label {
+    font-family: var(--font-meta);
+    font-size: 0.78rem;
+    color: rgba(200, 5, 5, 0.65);
+    letter-spacing: 0.02em;
+  }
+</style>

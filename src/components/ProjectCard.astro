@@ -1,0 +1,32 @@
+---
+import type { Project } from '../types/portfolio';
+import LocalVideo from './LocalVideo.astro';
+
+interface Props {
+  project: Project;
+}
+
+const { project } = Astro.props;
+const href = `/${project.slug}`;
+---
+
+<article class="project-card">
+  <div class="project-card__media">
+    <LocalVideo
+      src={project.previewVideo}
+      title={project.title}
+      aspectRatio={project.previewAspectRatio}
+      poster={project.posterImage}
+    />
+  </div>
+  <p class="project-card__caption">
+    <a
+      href={href}
+      class="project-card__link"
+      target={project.openInNewTab ? '_blank' : undefined}
+      rel={project.openInNewTab ? 'noopener noreferrer' : undefined}
+    >
+      {project.title}
+    </a>
+  </p>
+</article>

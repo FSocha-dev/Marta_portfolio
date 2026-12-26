@@ -1,0 +1,752 @@
+{
+  "generated_at": "2026-12-12",
+  "source_site": "https://www.martasocha.com",
+  "squarespace_site_id": "69344ff92973be3dd3fbe2fa",
+  "cloudflare_pages_file_limit_bytes": 26214400,
+  "cloudflare_pages_file_limit_label": "25 MiB",
+  "summary": {
+    "selected_works_count": 8,
+    "homepage_loop_sources": {
+      "vimeo": 0,
+      "squarespace_alexandria_hls": 4,
+      "squarespace_static_mp4": 4,
+      "local_mp4_files_in_backup": 0
+    },
+    "subpage_full_video_sources": {
+      "vimeo": 8,
+      "vimeo_with_privacy_hash": 0
+    },
+    "extra_xml_vimeo_pages": 4,
+    "local_photo_assets_webp": 12,
+    "local_about_assets_webp": 1,
+    "local_original_jpgs_in_saved_pages": 13,
+    "local_vimeo_blur_thumbnails": 8,
+    "custom_font_families": 3,
+    "local_font_files_in_backup": 0,
+    "custom_favicon_present": false,
+    "og_image_present": false,
+    "all_known_assets_under_25mib": true
+  },
+  "projects": [
+    {
+      "order": 1,
+      "slug": "/new-balance",
+      "title": "NEW BALANCE",
+      "vimeo_title": "New Balance",
+      "homepage_loop": {
+        "source_type": "squarespace_alexandria_hls",
+        "alexandria_library_id": "69344ff92973be3dd3fbe2fa",
+        "asset_id": "985da6ec-9bba-413e-ac85-9cc8e6c3e6e9",
+        "squarespace_video_object_id": "6a0e1d5170b3434503891038",
+        "url_pattern": "https://video.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/985da6ec-9bba-413e-ac85-9cc8e6c3e6e9/{variant}",
+        "poster_url": "https://video.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/985da6ec-9bba-413e-ac85-9cc8e6c3e6e9/thumbnail",
+        "poster_mime": "image/webp",
+        "poster_size_bytes": 125656,
+        "duration_seconds": 4.12,
+        "dimensions": "1920x1080",
+        "variants": ["1920:1080", "640:360"],
+        "aspect_ratio": 1.7777777777777777,
+        "video_codec": "h264",
+        "audio_codec": null,
+        "hls_bandwidth_bps": {
+          "640x360": 1856534,
+          "1920x1080": 3722444
+        },
+        "har_segment_count": 3,
+        "har_transferred_bytes": 5152176,
+        "har_transferred_mib": 4.91,
+        "video_attributes": {
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "playsinline": true
+        },
+        "notes": "Served as signed HLS segments (Expires/Signature stripped). No local MP4 exists in backup.",
+        "local_file": null,
+        "status": "missing_local_mp4",
+        "under_25mib_limit": true
+      },
+      "subpage_video": {
+        "source_type": "vimeo",
+        "vimeo_id": "1193492334",
+        "embed_url": "https://player.vimeo.com/video/1193492334?app_id=122963",
+        "privacy_hash_h": null,
+        "embed_params": {
+          "app_id": "122963"
+        },
+        "iframe_width": 350,
+        "iframe_height": 240,
+        "iframe_allow": "autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share",
+        "native_dimensions": "3154x2160",
+        "aspect_ratio": 1.4602,
+        "duration_seconds": 47.0,
+        "thumbnail_url": "https://i.vimeocdn.com/video/2158975866-7a80ffb259fd6872bf910a983e18db57beb6aa7b5cab08bd9a798d095621b508-d",
+        "local_thumbnail_blur": {
+          "path": "backup/podstrony z nagraniami video/NEW BALANCE — marta socha_files/2158975866-7a80ffb259fd6872bf910a983e18db57beb6aa7b5cab08bd9a798d095621b508-d",
+          "dimensions": "80x55",
+          "format": "jpeg",
+          "size_bytes": 1451
+        },
+        "status": "verified_external_vimeo"
+      }
+    },
+    {
+      "order": 2,
+      "slug": "/prm",
+      "title": "PRM",
+      "vimeo_title": "PRM",
+      "homepage_loop": {
+        "source_type": "squarespace_alexandria_hls",
+        "alexandria_library_id": "69344ff92973be3dd3fbe2fa",
+        "asset_id": "af409137-4757-4f4b-ac10-46921d6c9017",
+        "squarespace_video_object_id": "6a0e1c6e68dc3c55cb48cd06",
+        "url_pattern": "https://video.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/af409137-4757-4f4b-ac10-46921d6c9017/{variant}",
+        "poster_url": "https://video.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/af409137-4757-4f4b-ac10-46921d6c9017/thumbnail",
+        "poster_mime": "image/webp",
+        "poster_size_bytes": 22632,
+        "duration_seconds": 4.68,
+        "dimensions": "1920x1080",
+        "variants": ["1920:1080", "640:360"],
+        "aspect_ratio": 1.7777777777777777,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "hls_bandwidth_bps": {
+          "640x360": 1504401,
+          "1920x1080": 2697488
+        },
+        "har_segment_count": 6,
+        "har_transferred_bytes": 4264464,
+        "har_transferred_mib": 4.07,
+        "video_attributes": {
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "playsinline": true
+        },
+        "notes": "Served as signed HLS segments (Expires/Signature stripped). Only Alexandria loop with an AAC audio track (strip audio on re-export). No local MP4 exists in backup.",
+        "local_file": null,
+        "status": "missing_local_mp4",
+        "under_25mib_limit": true
+      },
+      "subpage_video": {
+        "source_type": "vimeo",
+        "vimeo_id": "1186714071",
+        "embed_url": "https://player.vimeo.com/video/1186714071?app_id=122963",
+        "privacy_hash_h": null,
+        "embed_params": {
+          "app_id": "122963"
+        },
+        "iframe_width": 426,
+        "iframe_height": 240,
+        "iframe_allow": "autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share",
+        "native_dimensions": "1920x1080",
+        "aspect_ratio": 1.7778,
+        "duration_seconds": 32.0,
+        "thumbnail_url": "https://i.vimeocdn.com/video/2150474856-e5d33377d9ce89c50d525ebdd316584d14fba3cc9a81ee9afd4f64331ff93494-d",
+        "local_thumbnail_blur": {
+          "path": "backup/podstrony z nagraniami video/PRM — marta socha_files/2150474856-e5d33377d9ce89c50d525ebdd316584d14fba3cc9a81ee9afd4f64331ff93494-d",
+          "dimensions": "80x45",
+          "format": "jpeg",
+          "size_bytes": 925
+        },
+        "status": "verified_external_vimeo"
+      }
+    },
+    {
+      "order": 3,
+      "slug": "/coals",
+      "title": "COALS - PIERROT",
+      "vimeo_title": "COALS - Pierrot",
+      "homepage_loop": {
+        "source_type": "squarespace_alexandria_hls",
+        "alexandria_library_id": "69344ff92973be3dd3fbe2fa",
+        "asset_id": "2a384a29-7d84-4cdb-9070-25dcde76ccea",
+        "squarespace_video_object_id": "6a159a8c9bbeeb1bb619bb09",
+        "url_pattern": "https://video.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/2a384a29-7d84-4cdb-9070-25dcde76ccea/{variant}",
+        "poster_url": "https://video.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/2a384a29-7d84-4cdb-9070-25dcde76ccea/thumbnail",
+        "poster_mime": "image/webp",
+        "poster_size_bytes": 25164,
+        "duration_seconds": 4.08,
+        "dimensions": "1920x1080",
+        "variants": ["1920:1080", "640:360"],
+        "aspect_ratio": 1.7777777777777777,
+        "video_codec": "h264",
+        "audio_codec": null,
+        "hls_bandwidth_bps": {
+          "640x360": 1450542,
+          "1920x1080": 2790778
+        },
+        "har_segment_count": 3,
+        "har_transferred_bytes": 3838608,
+        "har_transferred_mib": 3.66,
+        "video_attributes": {
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "playsinline": true
+        },
+        "notes": "Served as signed HLS segments (Expires/Signature stripped). No local MP4 exists in backup.",
+        "local_file": null,
+        "status": "missing_local_mp4",
+        "under_25mib_limit": true
+      },
+      "subpage_video": {
+        "source_type": "vimeo",
+        "vimeo_id": "1180520396",
+        "embed_url": "https://player.vimeo.com/video/1180520396?app_id=122963",
+        "privacy_hash_h": null,
+        "embed_params": {
+          "app_id": "122963"
+        },
+        "iframe_width": 426,
+        "iframe_height": 240,
+        "iframe_allow": "autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share",
+        "native_dimensions": "1920x1080",
+        "aspect_ratio": 1.7778,
+        "duration_seconds": 212.0,
+        "thumbnail_url": "https://i.vimeocdn.com/video/2142652320-0023fb9cb8665b84a6b2a163853403c26cdb2fabd32a34022460e6a961366b73-d",
+        "local_thumbnail_blur": {
+          "path": "backup/podstrony z nagraniami video/COALS — marta socha_files/2142652320-0023fb9cb8665b84a6b2a163853403c26cdb2fabd32a34022460e6a961366b73-d",
+          "dimensions": "80x45",
+          "format": "jpeg",
+          "size_bytes": 1167
+        },
+        "status": "verified_external_vimeo"
+      }
+    },
+    {
+      "order": 4,
+      "slug": "/mastercard",
+      "title": "MASTERCARD",
+      "vimeo_title": "MATA x MASTERCARD",
+      "homepage_loop": {
+        "source_type": "squarespace_alexandria_hls",
+        "alexandria_library_id": "69344ff92973be3dd3fbe2fa",
+        "asset_id": "fb19b4da-55f5-4b1c-a5dc-c7f9fa3bddfe",
+        "squarespace_video_object_id": "6a0e1d8d68dc3c55cb48ce50",
+        "url_pattern": "https://video.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/fb19b4da-55f5-4b1c-a5dc-c7f9fa3bddfe/{variant}",
+        "poster_url": "https://video.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/fb19b4da-55f5-4b1c-a5dc-c7f9fa3bddfe/thumbnail",
+        "poster_mime": "image/webp",
+        "poster_size_bytes": 26926,
+        "duration_seconds": 2.0,
+        "dimensions": "1920x1080",
+        "variants": ["1920:1080", "640:360"],
+        "aspect_ratio": 1.7777777777777777,
+        "video_codec": "h264",
+        "audio_codec": null,
+        "hls_bandwidth_bps": {
+          "640x360": 1383827,
+          "1920x1080": 2047956
+        },
+        "har_segment_count": 3,
+        "har_transferred_bytes": 1386336,
+        "har_transferred_mib": 1.32,
+        "video_attributes": {
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "playsinline": true
+        },
+        "notes": "Served as signed HLS segments (Expires/Signature stripped). No local MP4 exists in backup.",
+        "local_file": null,
+        "status": "missing_local_mp4",
+        "under_25mib_limit": true
+      },
+      "subpage_video": {
+        "source_type": "vimeo",
+        "vimeo_id": "1193638324",
+        "embed_url": "https://player.vimeo.com/video/1193638324?app_id=122963",
+        "privacy_hash_h": null,
+        "embed_params": {
+          "app_id": "122963"
+        },
+        "iframe_width": 426,
+        "iframe_height": 240,
+        "iframe_allow": "autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share",
+        "native_dimensions": "1920x1080",
+        "aspect_ratio": 1.7778,
+        "duration_seconds": 6.0,
+        "thumbnail_url": "https://i.vimeocdn.com/video/2159159878-3f2cad3a12a24013094c2abb84e4e6a23d13571877b43a9c2783161ad414e33f-d",
+        "local_thumbnail_blur": {
+          "path": "backup/podstrony z nagraniami video/MASTERCARD — marta socha_files/2159159878-3f2cad3a12a24013094c2abb84e4e6a23d13571877b43a9c2783161ad414e33f-d",
+          "dimensions": "80x45",
+          "format": "jpeg",
+          "size_bytes": 1105
+        },
+        "status": "verified_external_vimeo"
+      }
+    },
+    {
+      "order": 5,
+      "slug": "/jd-family-1",
+      "title": "JD SPORTS FRIENDS FAMILY",
+      "vimeo_title": "JD SPORTS CHRISTMAS FAMILY",
+      "homepage_loop": {
+        "source_type": "squarespace_static_mp4",
+        "filename": "JD_SAJT_NOV.mp4",
+        "source_url": "https://static1.squarespace.com/static/69344ff92973be3dd3fbe2fa/t/695ae860dd8a730a37a75f5d/1767565411870/JD_SAJT_NOV.mp4",
+        "mime_type": "video/mp4",
+        "file_size_bytes": 2958340,
+        "file_size_mib": 2.82,
+        "poster_url": null,
+        "video_attributes": {
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "playsinline": true,
+          "width": "100%"
+        },
+        "notes": "Original HTML appended ?autoplay=1&loop=1&autopause=0 to the MP4 <source> URL (unnecessary for HTML5 video).",
+        "local_file": null,
+        "status": "missing_local_mp4",
+        "under_25mib_limit": true
+      },
+      "subpage_video": {
+        "source_type": "vimeo",
+        "vimeo_id": "1151393111",
+        "embed_url": "https://player.vimeo.com/video/1151393111?app_id=122963",
+        "privacy_hash_h": null,
+        "embed_params": {
+          "app_id": "122963"
+        },
+        "iframe_width": 426,
+        "iframe_height": 240,
+        "iframe_allow": "autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share",
+        "native_dimensions": "1920x1080",
+        "aspect_ratio": 1.7778,
+        "duration_seconds": 30.0,
+        "thumbnail_url": "https://i.vimeocdn.com/video/2102578464-bfaed69bfba68aa4bbb896843c730d9eb5ab8ff7e848964518777590051c2f9e-d",
+        "local_thumbnail_blur": {
+          "path": "backup/podstrony z nagraniami video/JD FRIENDS — marta socha_files/2102578464-bfaed69bfba68aa4bbb896843c730d9eb5ab8ff7e848964518777590051c2f9e-d",
+          "dimensions": "80x45",
+          "format": "jpeg",
+          "size_bytes": 1229
+        },
+        "status": "verified_external_vimeo"
+      }
+    },
+    {
+      "order": 6,
+      "slug": "/igi-sda",
+      "title": "YOUNG IGI - S.D.A.",
+      "vimeo_title": "Young Igi - S.D.A.",
+      "homepage_loop": {
+        "source_type": "squarespace_static_mp4",
+        "filename": "SDA_SAJT.mp4",
+        "source_url": "https://static1.squarespace.com/static/69344ff92973be3dd3fbe2fa/t/695ab075576647640e75e272/1767551094960/SDA_SAJT.mp4",
+        "mime_type": "video/mp4",
+        "file_size_bytes": 1347642,
+        "file_size_mib": 1.29,
+        "poster_url": null,
+        "video_attributes": {
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "playsinline": true,
+          "width": "100%"
+        },
+        "notes": "Also referenced inside custom.css (malformed snippet without property name). Original HTML appended ?autoplay=1&loop=1&autopause=0.",
+        "local_file": null,
+        "status": "missing_local_mp4",
+        "under_25mib_limit": true
+      },
+      "subpage_video": {
+        "source_type": "vimeo",
+        "vimeo_id": "1018586586",
+        "embed_url": "https://player.vimeo.com/video/1018586586?app_id=122963",
+        "privacy_hash_h": null,
+        "embed_params": {
+          "app_id": "122963"
+        },
+        "iframe_width": 426,
+        "iframe_height": 240,
+        "iframe_allow": "autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share",
+        "native_dimensions": "1920x1080",
+        "aspect_ratio": 1.7778,
+        "duration_seconds": 175.0,
+        "thumbnail_url": "https://i.vimeocdn.com/video/1936811873-f5b541590edad7839ebd479c2de77b294ad5c9ceb4bbe027bf67ec6b72b38636-d",
+        "local_thumbnail_blur": {
+          "path": "backup/podstrony z nagraniami video/IGI SDA — marta socha_files/1936811873-f5b541590edad7839ebd479c2de77b294ad5c9ceb4bbe027bf67ec6b72b38636-d",
+          "dimensions": "80x45",
+          "format": "jpeg",
+          "size_bytes": 1211
+        },
+        "status": "verified_external_vimeo"
+      }
+    },
+    {
+      "order": 7,
+      "slug": "/ots-nyc",
+      "title": "OTSOCHODZI - NEW YORK FREESTYLE",
+      "vimeo_title": "Otsochodzi - New York Freestyle",
+      "homepage_loop": {
+        "source_type": "squarespace_static_mp4",
+        "filename": "OTS_NYC_SAJT.mp4",
+        "source_url": "https://static1.squarespace.com/static/69344ff92973be3dd3fbe2fa/t/695adf64d56759562176621b/1767563113054/OTS_NYC_SAJT.mp4",
+        "mime_type": "video/mp4",
+        "file_size_bytes": 4258723,
+        "file_size_mib": 4.06,
+        "poster_url": null,
+        "video_attributes": {
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "playsinline": true,
+          "width": "100%"
+        },
+        "notes": "Original HTML appended ?autoplay=1&loop=1&autopause=0.",
+        "local_file": null,
+        "status": "missing_local_mp4",
+        "under_25mib_limit": true
+      },
+      "subpage_video": {
+        "source_type": "vimeo",
+        "vimeo_id": "1151397560",
+        "embed_url": "https://player.vimeo.com/video/1151397560?app_id=122963",
+        "privacy_hash_h": null,
+        "embed_params": {
+          "app_id": "122963"
+        },
+        "iframe_width": 426,
+        "iframe_height": 240,
+        "iframe_allow": "autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share",
+        "native_dimensions": "1920x1080",
+        "aspect_ratio": 1.7778,
+        "duration_seconds": 137.0,
+        "thumbnail_url": "https://i.vimeocdn.com/video/2102584119-3598d8f754ad1745350462c6b92813477fc6c05679376e2685fd22c9c1776d98-d",
+        "local_thumbnail_blur": {
+          "path": "backup/podstrony z nagraniami video/OTS NYC — marta socha_files/2102584119-3598d8f754ad1745350462c6b92813477fc6c05679376e2685fd22c9c1776d98-d",
+          "dimensions": "80x45",
+          "format": "jpeg",
+          "size_bytes": 2074
+        },
+        "status": "verified_external_vimeo"
+      }
+    },
+    {
+      "order": 8,
+      "slug": "/zabka",
+      "title": "ŻABKA x PROSTO",
+      "vimeo_title": "ŻABKA x PROSTO",
+      "homepage_loop": {
+        "source_type": "squarespace_static_mp4",
+        "filename": "ZABKA_SAJT_NOV+NOV.mp4",
+        "source_url": "https://static1.squarespace.com/static/69344ff92973be3dd3fbe2fa/t/695ae91c780a38578feb27a3/1767565600705/ZABKA_SAJT_NOV+NOV.mp4",
+        "mime_type": "video/mp4",
+        "file_size_bytes": 3977904,
+        "file_size_mib": 3.79,
+        "poster_url": null,
+        "video_attributes": {
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "playsinline": true,
+          "width": "100%"
+        },
+        "notes": "Also referenced inside custom.css (malformed snippet without property name). Rename without '+' when hosting locally. Original HTML appended ?autoplay=1&loop=1&autopause=0.",
+        "local_file": null,
+        "status": "missing_local_mp4",
+        "under_25mib_limit": true
+      },
+      "subpage_video": {
+        "source_type": "vimeo",
+        "vimeo_id": "1018584066",
+        "embed_url": "https://player.vimeo.com/video/1018584066?app_id=122963",
+        "privacy_hash_h": null,
+        "embed_params": {
+          "app_id": "122963"
+        },
+        "iframe_width": 426,
+        "iframe_height": 240,
+        "iframe_allow": "autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share",
+        "native_dimensions": "1920x1080",
+        "aspect_ratio": 1.7778,
+        "duration_seconds": 15.0,
+        "thumbnail_url": "https://i.vimeocdn.com/video/1936808375-9fa332cf5fa94ed5d83473d58b76fe9af7e8858ff4216a49b10cef40f3a79824-d",
+        "local_thumbnail_blur": {
+          "path": "backup/podstrony z nagraniami video/ZABKA — marta socha_files/1936808375-9fa332cf5fa94ed5d83473d58b76fe9af7e8858ff4216a49b10cef40f3a79824-d",
+          "dimensions": "80x45",
+          "format": "jpeg",
+          "size_bytes": 1561
+        },
+        "status": "verified_external_vimeo"
+      }
+    }
+  ],
+  "extra_xml_pages": [
+    {
+      "slug": "/ots-mija",
+      "title": "OTS MIJA",
+      "wp_status": "publish",
+      "vimeo_id": "1104224949",
+      "embed_url": "https://player.vimeo.com/video/1104224949?app_id=122963",
+      "linked_on_homepage": false
+    },
+    {
+      "slug": "/jd-family",
+      "title": "JD FAMILY",
+      "wp_status": "publish",
+      "vimeo_id": "1151392492",
+      "embed_url": "https://player.vimeo.com/video/1151392492?app_id=122963",
+      "linked_on_homepage": false
+    },
+    {
+      "slug": "/ots-blok",
+      "title": "OTS BLOK",
+      "wp_status": "publish",
+      "vimeo_id": "1151395641",
+      "embed_url": "https://player.vimeo.com/video/1151395641?app_id=122963",
+      "linked_on_homepage": false
+    },
+    {
+      "slug": "/showreel",
+      "title": "showreel",
+      "wp_status": "publish",
+      "vimeo_id": "1161841289",
+      "embed_url": "https://player.vimeo.com/video/1161841289?app_id=122963",
+      "linked_on_homepage": false
+    }
+  ],
+  "pages": {
+    "about": {
+      "slug": "/about",
+      "assets": [
+        {
+          "id": "200017960017POST",
+          "role": "portrait",
+          "webp_path": "backup/assets/200017960017POST.webp",
+          "webp_size_bytes": 497290,
+          "jpg_path": "backup/about — marta socha_files/200017960017POST.jpg",
+          "jpg_size_bytes": 724355,
+          "width": 2500,
+          "height": 2621,
+          "size_savings_percent": 31.3,
+          "squarespace_url": "https://images.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/6aef02be-b02b-4e71-bdf4-cc44d0956f03/200017960017POST.jpg",
+          "under_25mib_limit": true,
+          "status": "local_ready"
+        }
+      ]
+    },
+    "photo": {
+      "slug": "/photo-4",
+      "assets": [
+        {
+          "id": "01",
+          "webp_path": "backup/assets/01.webp",
+          "webp_size_bytes": 669266,
+          "jpg_path": "backup/photo — marta socha_files/01.jpg",
+          "jpg_size_bytes": 1042805,
+          "width": 2500,
+          "height": 3087,
+          "size_savings_percent": 35.8,
+          "squarespace_url": "https://images.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/2c299b95-bc90-4ca5-91d5-8b11142d3554/01.jpg",
+          "under_25mib_limit": true,
+          "status": "local_ready"
+        },
+        {
+          "id": "02",
+          "webp_path": "backup/assets/02.webp",
+          "webp_size_bytes": 113330,
+          "jpg_path": "backup/photo — marta socha_files/02.jpg",
+          "jpg_size_bytes": 184419,
+          "width": 1542,
+          "height": 1028,
+          "size_savings_percent": 38.5,
+          "squarespace_url": "https://images.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/1aa38ce9-8225-4225-9372-2a491d0a5998/02.jpg",
+          "under_25mib_limit": true,
+          "status": "local_ready"
+        },
+        {
+          "id": "03",
+          "webp_path": "backup/assets/03.webp",
+          "webp_size_bytes": 424738,
+          "jpg_path": "backup/photo — marta socha_files/03.jpg",
+          "jpg_size_bytes": 562461,
+          "width": 1928,
+          "height": 1570,
+          "size_savings_percent": 24.5,
+          "squarespace_url": "https://images.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/2ad13779-8780-454a-b4c0-28265101a7a1/03.jpg",
+          "under_25mib_limit": true,
+          "status": "local_ready"
+        },
+        {
+          "id": "04",
+          "webp_path": "backup/assets/04.webp",
+          "webp_size_bytes": 107878,
+          "jpg_path": "backup/photo — marta socha_files/04.jpg",
+          "jpg_size_bytes": 161751,
+          "width": 1214,
+          "height": 809,
+          "size_savings_percent": 33.3,
+          "squarespace_url": "https://images.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/168b0edd-101a-4a83-8dfc-6cf76969b408/04.jpg",
+          "under_25mib_limit": true,
+          "status": "local_ready"
+        },
+        {
+          "id": "05",
+          "webp_path": "backup/assets/05.webp",
+          "webp_size_bytes": 663594,
+          "jpg_path": "backup/photo — marta socha_files/05.jpg",
+          "jpg_size_bytes": 800780,
+          "width": 2500,
+          "height": 1947,
+          "size_savings_percent": 17.1,
+          "squarespace_url": "https://images.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/b634f6e4-cee7-423b-9ec3-e9d924e9ee46/05.jpg",
+          "under_25mib_limit": true,
+          "status": "local_ready"
+        },
+        {
+          "id": "06",
+          "webp_path": "backup/assets/06.webp",
+          "webp_size_bytes": 99622,
+          "jpg_path": "backup/photo — marta socha_files/06.jpg",
+          "jpg_size_bytes": 224709,
+          "width": 1746,
+          "height": 1475,
+          "size_savings_percent": 55.7,
+          "squarespace_url": "https://images.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/98168180-509c-4674-b77f-9a8613c5aee4/06.jpg",
+          "under_25mib_limit": true,
+          "status": "local_ready"
+        },
+        {
+          "id": "07",
+          "webp_path": "backup/assets/07.webp",
+          "webp_size_bytes": 163590,
+          "jpg_path": "backup/photo — marta socha_files/07.jpg",
+          "jpg_size_bytes": 253540,
+          "width": 1578,
+          "height": 1052,
+          "size_savings_percent": 35.5,
+          "squarespace_url": "https://images.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/3d7f75a4-3d23-4569-af9a-b6b84ff76553/07.jpg",
+          "under_25mib_limit": true,
+          "status": "local_ready"
+        },
+        {
+          "id": "08",
+          "webp_path": "backup/assets/08.webp",
+          "webp_size_bytes": 897352,
+          "jpg_path": "backup/photo — marta socha_files/08.jpg",
+          "jpg_size_bytes": 1214061,
+          "width": 2500,
+          "height": 3143,
+          "size_savings_percent": 26.1,
+          "squarespace_url": "https://images.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/766f886b-d2c2-4b9f-a7b3-1ef604e46a6f/08.jpg",
+          "under_25mib_limit": true,
+          "status": "local_ready"
+        },
+        {
+          "id": "09",
+          "webp_path": "backup/assets/09.webp",
+          "webp_size_bytes": 68278,
+          "jpg_path": "backup/photo — marta socha_files/09.jpg",
+          "jpg_size_bytes": 129703,
+          "width": 908,
+          "height": 1145,
+          "size_savings_percent": 47.4,
+          "squarespace_url": "https://images.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/58ee6a53-e12d-4ae5-b142-03460be98a57/09.jpg",
+          "under_25mib_limit": true,
+          "status": "local_ready"
+        },
+        {
+          "id": "10",
+          "webp_path": "backup/assets/10.webp",
+          "webp_size_bytes": 599908,
+          "jpg_path": "backup/photo — marta socha_files/10.jpg",
+          "jpg_size_bytes": 725884,
+          "width": 2006,
+          "height": 1733,
+          "size_savings_percent": 17.4,
+          "squarespace_url": "https://images.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/17584105-004a-45de-a773-9e32c87eaea4/10.jpg",
+          "under_25mib_limit": true,
+          "status": "local_ready"
+        },
+        {
+          "id": "11",
+          "webp_path": "backup/assets/11.webp",
+          "webp_size_bytes": 559680,
+          "jpg_path": "backup/photo — marta socha_files/11.jpg",
+          "jpg_size_bytes": 634411,
+          "width": 2500,
+          "height": 1695,
+          "size_savings_percent": 11.8,
+          "squarespace_url": "https://images.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/af5aa303-ecea-4435-bb23-71d16be0793e/11.jpg",
+          "under_25mib_limit": true,
+          "status": "local_ready"
+        },
+        {
+          "id": "12",
+          "webp_path": "backup/assets/12.webp",
+          "webp_size_bytes": 186592,
+          "jpg_path": "backup/photo — marta socha_files/12.jpg",
+          "jpg_size_bytes": 293702,
+          "width": 1762,
+          "height": 1175,
+          "size_savings_percent": 36.5,
+          "squarespace_url": "https://images.squarespace-cdn.com/content/v1/69344ff92973be3dd3fbe2fa/01dabdac-67ca-4e01-b46f-0dd3f9cf42c5/12.jpg",
+          "under_25mib_limit": true,
+          "status": "local_ready"
+        }
+      ]
+    }
+  },
+  "fonts": [
+    {
+      "family": "Nunito Sans",
+      "provider": "squarespace_fonts_cdn",
+      "google_fonts_equivalent": "Nunito Sans",
+      "variants": [
+        { "weight": 400, "style": "normal", "subsets": ["latin", "latin-ext", "vietnamese", "cyrillic", "cyrillic-ext"], "latin_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/72c60f2d-fcc7-4c45-a2b5-13bb32410d52/latin.woff2", "latin_ext_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/f4b13614-7f19-433e-a39b-8a79c1ccfde8/latin-ext.woff2" },
+        { "weight": 400, "style": "italic", "subsets": ["latin", "latin-ext", "vietnamese", "cyrillic", "cyrillic-ext"], "latin_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/b4363838-f644-4269-a277-2ece4cf31de6/latin.woff2", "latin_ext_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/c3832582-ee38-48b0-8c46-f18b014cd3f6/latin-ext.woff2" },
+        { "weight": 700, "style": "normal", "subsets": ["latin", "latin-ext", "vietnamese", "cyrillic", "cyrillic-ext"], "latin_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/0ba8d383-b036-406f-913c-77027b6df7e1/latin.woff2", "latin_ext_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/35ecdce1-b97a-45f1-a9cb-2b71ef197243/latin-ext.woff2" },
+        { "weight": 700, "style": "italic", "subsets": ["latin", "latin-ext", "vietnamese", "cyrillic", "cyrillic-ext"], "latin_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/a067dfe4-ae5d-4154-a24a-f891930ebc25/latin.woff2", "latin_ext_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/a6cd822f-d142-446d-86db-4d3ffa889d41/latin-ext.woff2" }
+      ],
+      "local_files": [],
+      "status": "missing_local_woff2"
+    },
+    {
+      "family": "Oswald",
+      "provider": "squarespace_fonts_cdn",
+      "google_fonts_equivalent": "Oswald",
+      "variants": [
+        { "weight": 400, "style": "normal", "subsets": ["latin", "latin-ext", "vietnamese", "cyrillic", "cyrillic-ext"], "latin_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/c02dd75d-df69-4519-9bfc-eedeadf97567/latin.woff2", "latin_ext_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/c5f42a30-212b-4593-9ded-a48112aa7091/latin-ext.woff2" },
+        { "weight": 700, "style": "normal", "subsets": ["latin", "latin-ext", "vietnamese", "cyrillic", "cyrillic-ext"], "latin_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/90ab4a5d-8a5b-4f76-b1ac-22b64d8b3e35/latin.woff2", "latin_ext_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/007b0417-9200-496c-87c8-073e4234daea/latin-ext.woff2" }
+      ],
+      "local_files": [],
+      "status": "missing_local_woff2"
+    },
+    {
+      "family": "Sansita",
+      "provider": "squarespace_fonts_cdn",
+      "google_fonts_equivalent": "Sansita",
+      "variants": [
+        { "weight": 700, "style": "normal", "subsets": ["latin", "latin-ext"], "latin_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/6a88480c-7f4d-46bc-b511-28973beba7fa/latin.woff2", "latin_ext_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/639bf1c4-e6d6-459e-9183-006fe54d3e12/latin-ext.woff2" },
+        { "weight": 700, "style": "italic", "subsets": ["latin", "latin-ext"], "latin_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/729854c7-455b-40ab-a57d-067726e79e24/latin.woff2", "latin_ext_url": "https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/1ad46cb5-663a-45fc-a188-3f13d01fcfd3/latin-ext.woff2" }
+      ],
+      "local_files": [],
+      "status": "missing_local_woff2"
+    }
+  ],
+  "other_assets": {
+    "favicon": {
+      "current_url": "https://assets.squarespace.com/universal/default-favicon.ico",
+      "size_bytes": 6518,
+      "is_default_squarespace": true,
+      "local_file": null,
+      "status": "missing_custom_favicon"
+    },
+    "og_image": {
+      "current_url": null,
+      "local_file": null,
+      "status": "missing"
+    },
+    "site_logo_image": {
+      "current_url": null,
+      "notes": "Text-only site title ('marta socha')."
+    },
+    "inline_svgs": [
+      "Squarespace social icon sprite (Instagram)",
+      "Squarespace cart icon (unused)",
+      "Squarespace UI symbol sprite"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "marta-portfolio",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "@fontsource/nunito-sans": "^5.1.1",
+    "@fontsource/oswald": "^5.1.1",
+    "@fontsource/sansita": "^5.1.1",
+    "astro": "^5.1.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^5.7.2"
+  }
+}
