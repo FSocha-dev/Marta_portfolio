@@ -26,7 +26,12 @@ test('homepage renders 6 project cards with videos and zero Squarespace requests
   const response = await page.goto('/');
   expect(response?.status()).toBe(200);
 
-  await expect(page.getByText('freelance colorist', { exact: true })).toBeVisible();
+  await expect(page.getByText('freelance colorist', { exact: true })).toHaveCount(0);
+  await expect(page.locator('.site-nav__link')).toHaveText([
+    'color grading',
+    'photography',
+    'about',
+  ]);
   await expect(page.locator('[data-missing-video]')).toHaveCount(0);
   await expect(page.locator('video.local-video')).toHaveCount(6);
   await expect(page.locator('.project-card__link').nth(0)).toHaveText('RZUCIDLO JEWELLERY');
@@ -67,8 +72,14 @@ test('about page renders portrait and exact bio copy', async ({ page }) => {
   await expect(portrait).toBeVisible();
   await expect(portrait).toHaveAttribute('src', '/images/about/portrait.webp');
 
-  await expect(page.getByText(/Colorist based in Warsaw, Poland\./)).toBeVisible();
-  await expect(page.getByText('Feel free to say hi!')).toBeVisible();
+  const bio = page.locator('.about-bio p');
+  await expect(bio).toBeVisible();
+  await expect(bio).toContainText(
+    'Independent colorist based in Warsaw, Poland, working internationally across commercials, music videos, fashion films, documentaries and narrative cinema.',
+  );
+  await expect(bio).toContainText(
+    'Available for both remote and in-person grading sessions.',
+  );
 });
 
 test('photo gallery slideshow navigates via arrows and thumbnails', async ({ page }) => {

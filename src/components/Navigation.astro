@@ -11,16 +11,23 @@ const normalized = currentPath.length > 1 ? currentPath.replace(/\/+$/, '') : '/
 
 <nav class="site-nav" aria-label="Primary">
   {
-    siteConfig.nav.map((item) => {
+    siteConfig.nav.map((item, idx) => {
       const isActive = item.matchPaths.includes(currentPath) || item.matchPaths.includes(normalized);
       return (
-        <a
-          href={item.href}
-          class="site-nav__link"
-          aria-current={isActive ? 'page' : undefined}
-        >
-          {item.label}
-        </a>
+        <>
+          {idx > 0 && (
+            <span class="site-nav__sep" aria-hidden="true">
+              ·
+            </span>
+          )}
+          <a
+            href={item.href}
+            class="site-nav__link"
+            aria-current={isActive ? 'page' : undefined}
+          >
+            {item.label}
+          </a>
+        </>
       );
     })
   }

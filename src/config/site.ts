@@ -13,12 +13,12 @@ export const siteConfig = {
   emailHref: 'https://mail.google.com/mail/?view=cm&fs=1&to=socha.post@gmail.com',
   nav: [
     {
-      label: 'selected works',
+      label: 'color grading',
       href: '/',
       matchPaths: ['/', '/index.html'],
     },
     {
-      label: 'photo',
+      label: 'photography',
       href: '/photo-4',
       matchPaths: ['/photo-4', '/photo-4/'],
     },
