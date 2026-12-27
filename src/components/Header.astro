@@ -8,11 +8,16 @@ interface Props {
 }
 
 const { currentPath } = Astro.props;
+const normalized = currentPath.length > 1 ? currentPath.replace(/\/+$/, '') : '/';
+const isHome = normalized === '/' || normalized === '/index.html';
 ---
 
 <header class="site-header">
   <div class="site-header__inner">
-    <a href="/" class="site-title">{siteConfig.title}</a>
+    <div class="site-brand">
+      <a href="/" class="site-title">{siteConfig.title}</a>
+      {isHome && <p class="site-tagline">freelance colorist</p>}
+    </div>
     <Navigation currentPath={currentPath} />
     <button
       id="menu-toggle"

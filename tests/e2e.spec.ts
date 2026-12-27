@@ -26,7 +26,7 @@ test('homepage renders 6 project cards with videos and zero Squarespace requests
   const response = await page.goto('/');
   expect(response?.status()).toBe(200);
 
-  await expect(page.getByText('freelance colorist', { exact: true })).toHaveCount(0);
+  await expect(page.locator('.site-header .site-tagline')).toHaveText('freelance colorist');
   await expect(page.locator('.site-nav__link')).toHaveText([
     'color grading',
     'photography',
@@ -68,6 +68,7 @@ test('about page renders portrait and exact bio copy', async ({ page }) => {
   const response = await page.goto('/about');
   expect(response?.status()).toBe(200);
 
+  await expect(page.locator('.site-header .site-tagline')).toHaveCount(0);
   const portrait = page.locator('img.about-portrait');
   await expect(portrait).toBeVisible();
   await expect(portrait).toHaveAttribute('src', '/images/about/portrait.webp');

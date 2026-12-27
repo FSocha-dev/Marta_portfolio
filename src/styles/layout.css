@@ -22,13 +22,31 @@
 
 .site-header__inner {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 1rem;
   max-width: var(--max-page-width);
   margin: 0 auto;
   padding: 1.8vw var(--page-padding-desktop);
   transition: padding 140ms ease-in-out;
+}
+
+.site-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.site-tagline {
+  margin: 0.12rem 0 0;
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-style: normal;
+  font-size: clamp(0.92rem, 1vw, 1.05rem);
+  line-height: 1.2em;
+  letter-spacing: -0.01em;
+  color: var(--color-heading);
+  white-space: nowrap;
 }
 
 .site-title {
@@ -53,6 +71,7 @@
   display: flex;
   align-items: center;
   gap: 0.75rem;
+  padding-top: 0.25rem;
 }
 
 .site-nav__sep {
@@ -353,6 +372,10 @@
 
   .site-title {
     font-size: 1.25rem;
+  }
+
+  .site-tagline {
+    font-size: 0.875rem;
   }
 
   .site-nav {
